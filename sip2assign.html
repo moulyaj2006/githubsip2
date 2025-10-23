@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeans Tops Shopping</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #333;
+      overflow: hidden;
+    }
+
+    .navbar h1 {
+      float: left;
+      color: white;
+      text-align: center;
+      padding: 20px ;
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .navbar a {
+      float: right;
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 20px ;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .navbar a:hover {
+      background-color: #575757;
+    }
+
+    /* Product grid */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      padding: 20px;
+      justify-items: center;
+    }
+
+    .card {
+      background-color: white;
+      border: 1px solid #ccc;
+      border-radius: 20px;
+      width: 220px;
+      text-align: center;
+      padding: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px 0;
+      color: #333;
+    }
+
+    .card p {
+      margin: 0;
+      color: #555;
+    }
+
+    .card button {
+      margin-top: 10px;
+      background-color: #ff66b2;
+      border: none;
+      color: white;
+      padding: 10px ;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .card button:hover {
+      background-color: #e0559f;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <div class="navbar">
+    <h1>Jeans Tops Shopping</h1>
+    <a href="#">Profile</a>
+    <a href="#">Cart</a>
+    <a href="#">Categories</a>
+    <a href="#">Home</a>
+  </div>
+
+  <!-- Product Section -->
+  <div class="container">
+    <div class="card">
+      <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQnq2__LVUvKk6pZ65UrvRLMXPUIM5EVsJo-pK8n_GBH7LyBSYHVIJbhNbiG76dwrn9qDAeym289gBM-0yFaCSwt8cNAT7XA_2jUCeSXuw">
+      <h3>Blue Denim Top</h3>
+      <p>₹900</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSHTpX3u-kRItSSbFy9RGLPPyJmdizYSJzlijSTPp8G0PYs8ptP8vm8XpwfrnpJ68MD8Ztz4Uo1sR4UDKAnkyaiJXoT24vnY8di_A4XDek">
+      <h3>white shirt</h3>
+      <p>₹500</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRQOhXFzgFrwIGvUCVfGn87-2llXRJDfyGumRgMH6y7bASgQZlh1Z1RSxUlhHi1uBPdOUrv0tUHmSoeXGcI4qGYf6ob0mhg9qY2sM53p03c">
+      <h3>Pink Ruffle Top</h3>
+      <p>₹800</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/I/71zNElCafEL._AC_UY1100_.jpg">
+      <h3>Black  Top</h3>
+      <p>₹500</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://littleboxindia.com/cdn/shop/files/Solid_Ribbed_V-Neck_Full_Sleeves_Wrap_Top_In_Vanilla_1024x1024.webp?v=1746517765">
+      <h3>Yellow  Top</h3>
+      <p>₹499</p>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTVqiv65Fpar_lJYGO_xHAM7UA6KvCWrgaqELsRBlG-FgQvp0GMCqa_d2eO_vj3TzsfoIc8ZZBLN0YgIvE8pjRCvm8gmf1lgVagX59krps">
+      <h3>Green Casual Top</h3>
+      <p>₹799</p>
+      <button>Add to Cart</button>
+    </div>
+  </div>
+
+</body>
+</html>
